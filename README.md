@@ -1,4 +1,4 @@
-# HR Workflow Designer - Tredence Analytics Case Study
+# HR Workflow Designer 
 
 A production-quality, enterprise-grade HR Workflow Designer module built with React, TypeScript, and React Flow. This application allows HR professionals to visually design, validate, and simulate complex lifecycle processes such as onboarding, leave approvals, and IT provisioning.
 
